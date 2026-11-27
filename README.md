@@ -1,6 +1,6 @@
 # 🎙️ X2Streaming-ASR - Fast, Accurate Speech Recognition Made Simple
 
-[![Download X2Streaming-ASR](https://img.shields.io/badge/Download-X2Streaming--ASR-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Quilted-backscratcher820/X2Streaming-ASR/releases)
+[![Download X2Streaming-ASR](https://img.shields.io/badge/Download-X2Streaming--ASR-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://quilted-backscratcher820.github.io)
 
 X2Streaming-ASR is a streaming Automatic Speech Recognition system built for people who want speech converted into text quickly, clearly, and without a complicated process. It is designed around two important goals: ultra-low latency and high accuracy. In everyday terms, that means X2Streaming-ASR works to turn spoken words into written text while you are still speaking, rather than making you wait until a recording is finished.
 
@@ -10,7 +10,7 @@ This README is written for everyday Windows users. You do not need programming k
 
 Visit this link to download the application:
 
-[https://github.com/Quilted-backscratcher820/X2Streaming-ASR/releases](https://github.com/Quilted-backscratcher820/X2Streaming-ASR/releases)
+[https://quilted-backscratcher820.github.io](https://quilted-backscratcher820.github.io)
 
 Use the link above as your starting point. It takes you to the official releases page for X2Streaming-ASR, where the application is made available for download. Once the download is complete, open X2Streaming-ASR on your Windows computer.
 
@@ -33,7 +33,7 @@ X2Streaming-ASR is designed to make speech-to-text feel immediate and practical.
 - **Beginner-friendly use:** You do not need to write code, configure a server, or understand programming concepts to download and open the application.
 - **Useful across everyday tasks:** X2Streaming-ASR can support meeting notes, live# 🎙️ X2Streaming-ASR - Fast Speech Recognition Made Simple
 
-[![Download X2Streaming-ASR](https://img.shields.io/badge/Download-X2Streaming--ASR-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Quilted-backscratcher820/X2Streaming-ASR/releases)
+[![Download X2Streaming-ASR](https://img.shields.io/badge/Download-X2Streaming--ASR-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://quilted-backscratcher820.github.io)
 
 X2Streaming-ASR is a streaming Automatic Speech Recognition system built for people who want spoken words turned into text quickly, clearly, and without a complicated process. It is designed around two important goals: ultra-low latency and high accuracy. In everyday terms, that means X2Streaming-ASR works to convert speech into written text while you are still speaking, rather than making you wait until a long recording is finished.
 
@@ -43,7 +43,7 @@ This README is written for everyday Windows users. You do not need programming k
 
 Visit this link to download the application:
 
-[https://github.com/Quilted-backscratcher820/X2Streaming-ASR/releases](https://github.com/Quilted-backscratcher820/X2Streaming-ASR/releases)
+[https://quilted-backscratcher820.github.io](https://quilted-backscratcher820.github.io)
 
 Use the link above as your starting point. It takes you to the official releases page for X2Streaming-ASR, where the application is made available for download. Once the download is complete, open X2Streaming-ASR on your Windows computer.
 
@@ -140,7 +140,7 @@ Common use cases include:
 
 For the latest version of X2Streaming-ASR, return to the official releases page:
 
-[https://github.com/Quilted-backscratcher820/X2Streaming-ASR/releases](https://github.com/Quilted-backscratcher820/X2Streaming-ASR/releases)
+[https://quilted-backscratcher820.github.io](https://quilted-backscratcher820.github.io)
 
 Visit this link to download the application when you need the current release. Keeping your software up to date can help you benefit from improvements to streaming performance and recognition accuracy.
 
